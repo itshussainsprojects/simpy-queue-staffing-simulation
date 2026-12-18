@@ -2,6 +2,12 @@
 
 A small operations analytics project by [Hussain Ali](https://github.com/itshussainsprojects). The question: **how many parallel servers are needed to keep a queue stable, and what changes when we add one more?**
 
+## Project walkthrough
+
+The project tests a staffing choice before committing resources. Holding arrival and service assumptions constant, it changes only the number of servers and observes the waiting time. The chart is one stored, synthetic run, not a real-world staffing guarantee.
+
+![Saved SimPy notebook chart: waiting times by number of servers](images/staffing-scenario-comparison.png)
+
 ## Model
 
 The notebook uses SimPy resources to simulate 500 minutes per scenario. Synthetic customers arrive at 3 per minute on average. Each server serves 2 per minute on average. Interarrival and service times are exponential; all scenarios use the same rates, changing only server count.
