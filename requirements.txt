@@ -1,0 +1,2 @@
+simpy>=4,<5
+matplotlib>=3,<4
